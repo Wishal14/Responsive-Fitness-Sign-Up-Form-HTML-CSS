@@ -1,0 +1,74 @@
+body {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: rgb(138, 133, 133);
+    display: flex;
+    align-items: center;
+    height: 50px;
+    border-top-right-radius: 5px;
+    border-top-left-radius: 5px;
+    padding: 0 20px;
+
+}
+
+#logo {
+    flex-grow: 1;
+    font-family: serif;
+    color: white;
+    font-size: 30px;
+    padding: 0 20px;
+    letter-spacing: 1px;
+
+
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    height: 100%;
+    justify-content: center;
+}
+
+ul li {
+    height: 100%;
+}
+
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+button {
+    padding: 3px 10px;
+
+}
+
+#search {
+    padding: 3px 10px;
+    width: 150px;
+}
+
+
+#text {
+    margin-left: 35px;
+}
+
+#p1 {
+    margin-left: 35px;
+}
+
+#p3 {
+    margin-left: 35px;
+}
